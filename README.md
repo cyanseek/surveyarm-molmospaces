@@ -54,11 +54,13 @@ git -C ../molmospaces checkout --detach 4d95e0c1efd9c827ac826c5ab5133c8663fcb1d3
 python3.11 -m venv .venv
 . .venv/bin/activate
 python -m pip install --no-deps --index-url https://download.pytorch.org/whl/cpu torch==2.7.1+cpu torchvision==0.22.1+cpu
-python -m pip install -r requirements-linux.txt
+python -m pip install -r requirements-eval-linux.txt
 python -m pip check
 export NLTK_DATA="$PWD/../surveyarm-data/nltk_data"
 python -m nltk.downloader -d "$NLTK_DATA" wordnet wordnet2022
 ```
+
+The [evaluation dependencies](requirements-eval-linux.txt) omit one optional test utility from the [environment recorded for the original runs](requirements-linux.txt). The [Linux wheel for decord 0.6.0](https://pypi.org/project/decord/0.6.0/#files) advertises Python 3 but carries a CPython 3.6 tag inside. On Linux x86-64 with Python 3.11, pip 25.0.1 and 26.1.2 report an unsupported platform when checking that package. The pinned [upstream test helpers](https://github.com/allenai/molmospaces/blob/4d95e0c1efd9c827ac826c5ab5133c8663fcb1d3/molmo_spaces/utils/test_utils.py#L9) use it to read videos. The controllers, evaluator and CSV converter here do not require those helpers.
 
 Pick one command per task and run them sequentially. Each results directory must be new. Use the device allocated to your process for EGL. The recorded runs used a single visible device.
 
