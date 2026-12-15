@@ -1,0 +1,22 @@
+{
+ "tasks": {
+  "Close": {
+   "houses": 41,
+   "main": {
+    "sha256": "efb6c8f2aa03d21d74f5fa953189f9877f99829bcfb722cc8d6a8ace85c5e559",
+    "size": 8979084
+   },
+   "overlap": 0,
+   "total": 915
+  },
+  "Open": {
+   "houses": 41,
+   "main": {
+    "sha256": "8745b89f28c7199a08f64a88049a1333426f6e8320ae5e01046eb1f129fa30ef",
+    "size": 10171541
+   },
+   "overlap": 0,
+   "total": 1000
+  }
+ }
+}

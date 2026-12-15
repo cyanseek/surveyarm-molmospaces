@@ -1,0 +1,286 @@
+{
+  "objects/objathor_metadata/20260129/mjthor_resource_file_to_size_mb.json": {
+    "bytes": 118,
+    "sha256": "db6a476488451044d5557c12f49512570ecb6f3c7c5313706440f378e8b115ec"
+  },
+  "objects/objathor_metadata/20260129/mjthor_resources_combined_meta.json.gz": {
+    "bytes": 103,
+    "sha256": "2d57f68583e7c32af64177b2c7e94d82446d5e3444f204b06fc0f2177a2373d3"
+  },
+  "objects/objathor_metadata/20260129/objathor_metadata_clip_features.pkl.tar.zst": {
+    "bytes": 747675779,
+    "sha256": "ca015c94c31dea991d1d38b8b0190ab3d0ab124669da3ab9bea756a19f2e8d35"
+  },
+  "objects/objathor_metadata/20260129/objathor_metadata_objects_metadata.json.gz.tar.zst": {
+    "bytes": 65203515,
+    "sha256": "d218feec2f078296cbe388bcd5af81030d179ad843c60e7a805d1c22a0ea55ea"
+  },
+  "objects/thor/20251117/mjthor_resource_file_to_size_mb.json": {
+    "bytes": 704,
+    "sha256": "ad3d83680e44ca8e19a447c80051ba5e4b407ba0408f623dd2173b522d94bb78"
+  },
+  "objects/thor/20251117/mjthor_resources_combined_meta.json.gz": {
+    "bytes": 346499,
+    "sha256": "4abad4f2b98057d3fe78bb44265c9eea66eff98ecd20e9cece14a37d93b1fe25"
+  },
+  "objects/thor/20251117/thor_Bathroom Objects.tar.zst": {
+    "bytes": 25217091,
+    "sha256": "393a8158858781a23521c9d52182559fb5fa90a073a09103123511495571a90c"
+  },
+  "objects/thor/20251117/thor_Bedroom Objects.tar.zst": {
+    "bytes": 209358859,
+    "sha256": "59cf3f15388e24c658d4f165c731c2d9d9c31720edb1f948dea983d602e1919a"
+  },
+  "objects/thor/20251117/thor_Common Objects.tar.zst": {
+    "bytes": 41265813,
+    "sha256": "724dfa87cc92ff780c8a7c0d8352462a3c819b283bd595d8d652471ecce84e1e"
+  },
+  "objects/thor/20251117/thor_Kitchen Objects.tar.zst": {
+    "bytes": 154957352,
+    "sha256": "0138e8954829e51f3a151652b9c1ba8a7a14b234467bc658de76a03a65283fdc"
+  },
+  "objects/thor/20251117/thor_Living Room Objects.tar.zst": {
+    "bytes": 84029336,
+    "sha256": "79cd9669719077208b6e095832f57e8ed3f6ca0132353794341abb20ac5ae070"
+  },
+  "objects/thor/20251117/thor_Living Room and Bedroom Objects.tar.zst": {
+    "bytes": 32690178,
+    "sha256": "0b7ed54044802750aa8e82593db3c392b6b68a0d1f4e74b72ed08d655fc8a6c8"
+  },
+  "objects/thor/20251117/thor_ManipulaTHOR Objects.tar.zst": {
+    "bytes": 22022420,
+    "sha256": "2f9391c6ada812cc0e5f6733418901483039def53feebb34db0cf4d827acf950"
+  },
+  "objects/thor/20251117/thor_Miscellaneous Objects.tar.zst": {
+    "bytes": 12130249,
+    "sha256": "16d5c9a7cfa238f80e2365f8e66856895cf21387bc433e90765ff32a22a2dbf2"
+  },
+  "objects/thor/20251117/thor_RoboTHOR Objects.tar.zst": {
+    "bytes": 118904472,
+    "sha256": "c1e449b1b4861a283bfea392d9d0e4dd238e627262e1590c74b4939e48f79f7b"
+  },
+  "objects/thor/20251117/thor_SkyBox/Sky.tar.zst": {
+    "bytes": 224972185,
+    "sha256": "671861ba1973ce233c0fe6102a9ce0fe6c79bc87d91a776ae2ec3d9a7b3e8735"
+  },
+  "objects/thor/20251117/thor_Textures.tar.zst": {
+    "bytes": 643230943,
+    "sha256": "d8900f4e19d29cb0a0f2c696965f8020ec2cab867c32ee4e2e6f45b8c7ddcbb7"
+  },
+  "objects/thor/20251117/thor_asset_id_to_object_type.json.tar.zst": {
+    "bytes": 5916,
+    "sha256": "34f5fa6985509de5564001112d2ec6c2e77a8e0a75d41dc34ba21e7eeeb6da80"
+  },
+  "objects/thor/20251117/thor_desert.png.tar.zst": {
+    "bytes": 1862100,
+    "sha256": "59d916dda604e09f998880e7d3f147238db0e942bfc23534abc513c833b2bf16"
+  },
+  "objects/thor/20251117/thor_material.tar.zst": {
+    "bytes": 32253,
+    "sha256": "9a6b722dac79678f5e3c8bc323c5553273d671ef68b307cd081474aeeabaf402"
+  },
+  "objects/thor/20251117/thor_obj_count_20250308_12.tar.zst": {
+    "bytes": 301,
+    "sha256": "6ac39faf7a21c714cc1a7a3e1b7ccdd95cd2ebd0201379694ac6d4668f81dafe"
+  },
+  "objects/thor/20251117/thor_tweaks_status.json.tar.zst": {
+    "bytes": 207,
+    "sha256": "dc30c5fff27594c6eddc8f595ecdb264a082838062a174ebd5e7e4aa89bafc9a"
+  },
+  "objects/thor/20251117/thor_xml_count_202503.tar.zst": {
+    "bytes": 1374,
+    "sha256": "3f3e23a8ec284520fb64b2c5c4020f4db8c25c42f54458d070b3dc01a57e852a"
+  },
+  "robots/franka_droid/20260127/franka_droid.tar.zst": {
+    "bytes": 42857116,
+    "sha256": "e5b197116b8ab455d7797dd96becc0b9eb1534553318b7c2d061f47f3408253e"
+  },
+  "robots/franka_droid/20260127/mjthor_resource_file_to_size_mb.json": {
+    "bytes": 32,
+    "sha256": "398db3f4a1c1cfc8a8f6e46ba8d1e1d5174b5e188c5d96814ae250f1652b3c4d"
+  },
+  "robots/franka_droid/20260127/mjthor_resources_combined_meta.json.gz": {
+    "bytes": 749,
+    "sha256": "605e89a4cebc35187583ae9701ce24449f2d3fba2ddfdfe5535d39baa35f3dd6"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan13_physics.tar.zst": {
+    "bytes": 11265680,
+    "sha256": "84e8c779bcaf2f46829bda4a0965ea8e7e969280bfa11cd1837ce3b677ddb28a"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan14_physics.tar.zst": {
+    "bytes": 2338876,
+    "sha256": "b9f11084ee655254584114f77e8c194d92df25c372e50fb37678c16ad1741102"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan15_physics.tar.zst": {
+    "bytes": 2504176,
+    "sha256": "0d2967cbaafc04ee838485abb00203338cbbd35cf6e953af8a4e739d5abfaa96"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan16_physics.tar.zst": {
+    "bytes": 4428593,
+    "sha256": "da2252b388169831bfd945b7032c8dd818bf9c87f8f17b017ec71bd47b160ecd"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan17_physics.tar.zst": {
+    "bytes": 5512451,
+    "sha256": "6343b0f5c6482859067d8f6cd5dab0b36b2d79c0d0861923c4f3d988003a24c9"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan18_physics.tar.zst": {
+    "bytes": 3678520,
+    "sha256": "e4585b801ad484608fc6760b8c03b2c034ae0a40d29adc9c5cdfc867ff069eb4"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan19_physics.tar.zst": {
+    "bytes": 2150243,
+    "sha256": "5b3312b4c1daf50705d98b20f82bc41c899a0f5244473ddde28581a9d456a203"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan20_physics.tar.zst": {
+    "bytes": 2627602,
+    "sha256": "de40930eea4658488633400b3c38d670fc8aa65bc07be84fa665b2ab98d92785"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan213_physics.tar.zst": {
+    "bytes": 7387289,
+    "sha256": "b5922fdb84531f6778a5ef9b04c32bf961c7819bd33b6675205ae4f93ae473aa"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan216_physics.tar.zst": {
+    "bytes": 3953165,
+    "sha256": "20ad931c08cc96b450b655327bbe910fd2aa439a65705cd6d61144ff09cb9b39"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan217_physics.tar.zst": {
+    "bytes": 5936471,
+    "sha256": "16fa5535e7402ba304fba2dcb1a19e08f2ccfa6c0e2c9dd314c9efb2e4858dcf"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan218_physics.tar.zst": {
+    "bytes": 7469426,
+    "sha256": "54a576669b94c5b64410877c38858a984c35e61df5ecb5b7469601045c5c0aeb"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan219_physics.tar.zst": {
+    "bytes": 6476070,
+    "sha256": "1a8bcda1990ccb18e3e9b65e6480cbc3b35f88d926c82d3a7434b0880b919537"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan21_physics.tar.zst": {
+    "bytes": 2053716,
+    "sha256": "e975cac064561c52f263dd3e39223c9e5861ea5ca7edeaf3c6c0d694ccb388d9"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan220_physics.tar.zst": {
+    "bytes": 7260999,
+    "sha256": "da06b1e67359c73acea27624135849d65b37eaf189dd5b6998739ed4ef8c3827"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan221_physics.tar.zst": {
+    "bytes": 3682476,
+    "sha256": "bdd8fe4db5d51a78a3383a3dade9b5c58dc665245fd3e9151ecacde959622aac"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan222_physics.tar.zst": {
+    "bytes": 5126972,
+    "sha256": "ea7025012ee9e261d9065ed3ec0611111626d96aa90ba63e4dc85880db677b4a"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan224_physics.tar.zst": {
+    "bytes": 8330740,
+    "sha256": "de673592d56806c761d92f79737f7119172d8feb4a33c9bf4d9c4c6c50aca8c9"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan22_physics.tar.zst": {
+    "bytes": 2886938,
+    "sha256": "48938541ec29ec55bd8de6c34e0a24307ac8e9435b03795df248df70263b03b8"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan24_physics.tar.zst": {
+    "bytes": 3999063,
+    "sha256": "0ca48166275482d8e88094d6b61ed471be9cbd99e4daf1a6a2ae7e93c33296f3"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan313_physics.tar.zst": {
+    "bytes": 1458022,
+    "sha256": "10ce86cbb0c4543603aa1f0e39ef0013402fc529ef34360d10dda8491ab974bb"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan314_physics.tar.zst": {
+    "bytes": 3439826,
+    "sha256": "2a96300da4cf96143399cd8b7f141d59f89b34544ecdb0b200d6eb1ee5ca2bf4"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan315_physics.tar.zst": {
+    "bytes": 3263160,
+    "sha256": "c2fbb46deed91554a6317bb536c0091e54dbcec6a147b147a0ab8d204b5a7fcf"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan316_physics.tar.zst": {
+    "bytes": 991425,
+    "sha256": "4b9172d4210b2e01660101c14a99056b5ddcc81d7f93ff57bacd1bb085f57c85"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan317_physics.tar.zst": {
+    "bytes": 1965779,
+    "sha256": "57f64a5a00fee12a4e8a0f69990621180c5ac7d0d81edfa83f43778c6ba990ac"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan318_physics.tar.zst": {
+    "bytes": 2967632,
+    "sha256": "671654b745ba655665ba460169072443f20ec57c42b154563f8f9637295a8053"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan321_physics.tar.zst": {
+    "bytes": 3095076,
+    "sha256": "fc8231ddcd292de6443dc89de5b3e1abdd81ba89db908b2d0e04281f6ad5dc35"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan322_physics.tar.zst": {
+    "bytes": 3320900,
+    "sha256": "4c2f8c57bb2a160379d73aed425790e5052743981b3cf892679b1087deab5b4a"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan323_physics.tar.zst": {
+    "bytes": 1839832,
+    "sha256": "92bdbb9bcaa2fc89335a2894bd6829b78708a113a311021e64cd572fba9205f3"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan413_physics.tar.zst": {
+    "bytes": 4041979,
+    "sha256": "d00a556e6c1a4c83ff9a6e2c768956cd0783a13ccabc40f1c69ab4a5c37956ca"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan414_physics.tar.zst": {
+    "bytes": 2855972,
+    "sha256": "fd5f62800f36d226027778291619964c794bf48b53cae4421e0d02fa9c48c720"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan415_physics.tar.zst": {
+    "bytes": 3568659,
+    "sha256": "7c3a87d7b71f8062d5daa50a7ba6ff8714a4065e2d25e0601d44317cf4135950"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan416_physics.tar.zst": {
+    "bytes": 4645637,
+    "sha256": "a132bc8e1f598da6ac05222ea0da633f64295be0ea756a0e37647e7a6c8ae4c4"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan417_physics.tar.zst": {
+    "bytes": 4115266,
+    "sha256": "4d6f76cb21d5247529f085bb168961eb14e8e85ce611d6a94eac20be6dfc1f51"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan418_physics.tar.zst": {
+    "bytes": 2182629,
+    "sha256": "9d44e6cb93a802796966181e741d9cfae9852c6ff674c1685c396612f6c0ec2b"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan419_physics.tar.zst": {
+    "bytes": 3165719,
+    "sha256": "04fb4a4b329242cb889ba6a02097f9f4eae9560a24a22f68626112e4dadcbc94"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan420_physics.tar.zst": {
+    "bytes": 3638684,
+    "sha256": "d131a7093d2f27575d3a9e2ec7d7aa8f185c48f69aec55efc7db2d4cff71eb6a"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan421_physics.tar.zst": {
+    "bytes": 5088853,
+    "sha256": "679b968ffc2cca9e94264a214837fb8762e618102be804c332e79ff6860f4d0e"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan422_physics.tar.zst": {
+    "bytes": 2114423,
+    "sha256": "5c5ddaee922746ddb6f4ae262c67959e95d11992d114951eabde5e358470b8e5"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan423_physics.tar.zst": {
+    "bytes": 2677603,
+    "sha256": "d8ab6bae2c6136681ce22e40726a93a10fb3a8806f84c8300591e6625c0af41a"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_FloorPlan424_physics.tar.zst": {
+    "bytes": 2487661,
+    "sha256": "c0bdb15afbfb0c2f01a9c676dde4e1c45a33ab497f4fcb06ed0d883bdbd4b17e"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_Textures.tar.zst": {
+    "bytes": 28360949,
+    "sha256": "17a528f22d2f740deef86d5e8ccfa9ccc7cb5a240c9739ce6cbc7f4e9839ca8a"
+  },
+  "scenes/ithor/20251217_with_occupancy/ithor_housegen_build_settings.json.tar.zst": {
+    "bytes": 592,
+    "sha256": "c278b125a61b74f079a73652c511ad8095643c720acb480b3ef4c4d22206bfbb"
+  },
+  "scenes/ithor/20251217_with_occupancy/mjthor_resource_file_to_size_mb.json": {
+    "bytes": 5445,
+    "sha256": "4f44ed06432b8388e79d6746bd61c74241356ebd0b47097e3bc2e819c02add22"
+  },
+  "scenes/ithor/20251217_with_occupancy/mjthor_resources_combined_meta.json.gz": {
+    "bytes": 313080,
+    "sha256": "a9140a826aa5dbad4389441390e5da4a3a39ebe5d8b057180c0b3927274f33b8"
+  }
+}

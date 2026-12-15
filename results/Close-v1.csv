@@ -1,0 +1,15 @@
+# policy_name: SurveyArm
+# run_path: Close
+# dt: 0.1
+# max_steps: None
+policy,category,successes,total,success_rate_pct,ci_95_low_pct,ci_95_high_pct,oracle_successes,oracle_rate_pct,oracle_ci_95_low_pct,oracle_ci_95_high_pct,jerk_joint_mean,jerk_joint_std
+SurveyArm,Cabinet,43,44,97.73,88.23,99.46,43,97.73,88.23,99.46,20.393782,5.551324
+SurveyArm,Chestofdrawers,210,210,100.0,98.27,99.99,210,100.0,98.27,99.99,20.359202,5.586864
+SurveyArm,Coffeetable,2,2,100.0,29.24,99.16,2,100.0,29.24,99.16,19.250127,2.139651
+SurveyArm,Desk,42,42,100.0,91.78,99.94,42,100.0,91.78,99.94,23.177244,7.675881
+SurveyArm,Door,3,3,100.0,39.76,99.37,3,100.0,39.76,99.37,30.901991,7.343224
+SurveyArm,Drawer,296,298,99.33,97.6,99.79,296,99.33,97.6,99.79,21.448371,7.369039
+SurveyArm,Refrigerator,2,2,100.0,29.24,99.16,2,100.0,29.24,99.16,30.779519,10.813475
+SurveyArm,Safe,1,1,100.0,15.81,98.74,1,100.0,15.81,98.74,16.286857,0.0
+SurveyArm,Stand,313,313,100.0,98.83,99.99,313,100.0,98.83,99.99,20.235922,4.752592
+SurveyArm,OVERALL,912,915,99.67,99.05,99.88,912,99.67,99.05,99.88,20.853239,6.191857
